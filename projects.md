@@ -6,4 +6,10 @@ permalink: /projects/
 
 ## Current Projects
 
-Describe your projects here.
+### Comparative Genomics of Host-Associated Bacteria
+
+## Past Projects
+
+### Tetrodotoxin, Fungal Pathogen Infection, and Host-associated Bacterial Interactions
+
+### Occupancy Modeling of Western Chicken Turtles
