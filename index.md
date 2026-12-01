@@ -21,9 +21,9 @@ header:
     - label: "CV"
       url: "/CV/"
       btn_class: "btn--primary"
-excerpt: "Researcher, builder, and visual storyteller."
+excerpt: "My research explores how host-associated bacteria protect against pathogens utilizing comparative genomics and systems biology."
 ---
 
-Welcome to my website.
+Welcome!
 
-I explore research, build projects, capture photography, and write about ideas.
+My research explores how host-associated bacteria protect against pathogens utilizing comparative genomics and systems biology.
